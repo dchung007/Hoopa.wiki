@@ -1,5 +1,1 @@
-```js
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/62b6298f69be0b672c3b05e5'> </iframe>
-```
-
-DB(https://dbdiagram.io/d/62b6298f69be0b672c3b05e5)
+![Hoopa-db-schema](https://user-images.githubusercontent.com/84115420/175686686-4568c19d-b347-4e2d-9936-75936e9ca2c5.png)
